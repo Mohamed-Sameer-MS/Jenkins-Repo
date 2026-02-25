@@ -1,3 +1,4 @@
 #!/bin/bash
 echo "Hello, Jenkins Build Successful!"
 date
+echo "New Line Added to the script"
